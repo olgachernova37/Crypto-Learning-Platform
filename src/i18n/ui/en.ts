@@ -2,6 +2,7 @@
 // Values are strings, or small functions for text with numbers/names in it.
 import { account } from "./en/account";
 import { admin } from "./en/admin";
+import { author } from "./en/author";
 import { ai } from "./en/ai";
 import { common } from "./en/common";
 import { finale } from "./en/finale";
@@ -18,5 +19,5 @@ import { shell } from "./en/shell";
 import { voyage } from "./en/voyage";
 import { wallet } from "./en/wallet";
 
-export const en = { common, shell, home, journey, lesson, quiz, ai, practice, wallet, finale, progress, partners, account, admin, voyage, privacy, share };
+export const en = { common, shell, home, journey, lesson, quiz, ai, practice, wallet, finale, progress, partners, account, admin, voyage, privacy, share, author };
 export type Dict = typeof en;

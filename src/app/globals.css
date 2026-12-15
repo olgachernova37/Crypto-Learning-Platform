@@ -65,3 +65,11 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* About-the-author card on the landing page: grows out of the photo button. */
+@keyframes author-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}

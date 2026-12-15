@@ -778,4 +778,16 @@ export const de: DeepPartial<Dict> = {
       cardAlt: "Crypto-Voyage-Karte",
     },
   },
+  author: {
+    button: "Über die Autorin",
+    kicker: "Über die Autorin",
+    name: "Olha Demianyk",
+    role: "Full-Stack-Entwicklerin · Web3 & KI",
+    about:
+      "Ich bin Full-Stack-Entwicklerin mit einem Master in Software Engineering und studiere an der 42 Prague. Ich baue Apps von Anfang bis Ende – Oberfläche, Server und Daten. Im Krypto-Bereich schreibe ich Smart Contracts und verbinde Apps mit Solana. Mit KI-Tools arbeite ich schnell, und ich gestalte in Figma.",
+    project:
+      "Crypto Voyage habe ich für den Hackathon SolanaCZE Build Station in Prag gebaut. Die NFT-Belohnungen werden im Solana-Devnet mit Token-2022 erstellt, und die Übungs-Wallet läuft mit Solana Kit. Mein Ziel: Krypto, das sich für absolute Anfänger einfach und sicher anfühlt.",
+    github: "GitHub",
+    close: "Schließen",
+  },
 };

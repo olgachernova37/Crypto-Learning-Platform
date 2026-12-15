@@ -573,4 +573,16 @@ export const cs: DeepPartial<Dict> = {
       ],
     },
   },
+  author: {
+    button: "O autorce",
+    kicker: "O autorce",
+    name: "Olha Demianyk",
+    role: "Full-stack vývojářka · Web3 a AI",
+    about:
+      "Jsem full-stack vývojářka s magisterským titulem v oboru softwarové inženýrství a studuji na 42 Prague. Stavím aplikace od začátku do konce – rozhraní, server i data. V kryptu píšu smart kontrakty a propojuji aplikace se Solanou. S AI nástroji pracuji rychle a navrhuji ve Figmě.",
+    project:
+      "Crypto Voyage jsem postavila na hackathon SolanaCZE Build Station v Praze. NFT odměny se mintují na Solana devnetu přes Token-2022 a cvičná peněženka běží na Solana Kit. Můj cíl: aby krypto bylo pro úplné začátečníky jednoduché a bezpečné.",
+    github: "GitHub",
+    close: "Zavřít",
+  },
 };
